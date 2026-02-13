@@ -1,0 +1,332 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "452f15a0-fdaa-4760-91c7-78325f202fd6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese un Texto:  Hola como estas\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hola como estas\n",
+      "15\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 1:\n",
+    "#Escribe un programa que solicite ingresar una cadena de texto.\n",
+    "#El programa debe imprimir el texto original y, en una segunda línea de la salida, el número de caracteres ingresados.\n",
+    "\n",
+    "texto = input(\"Ingrese un Texto: \")\n",
+    "print(texto)\n",
+    "print(len(texto))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "d5b15fe6-c202-4de7-be67-6b7bf400e210",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese su nombre:  Carlos\n",
+      "Ingrese su apellido:  Salvador\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Carlos Salvador\n",
+      "CS\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 2:\n",
+    "#Escribe un programa que solicite dos veces texto al usuario.\n",
+    "#La primera entrada debe ser el nombre.\n",
+    "#La segunda entrada debe ser el apellido.\n",
+    "#El programa debe imprimir el nombre completo en una línea y las iniciales de la persona en la segunda línea.\n",
+    "\n",
+    "nombre = input(\"Ingrese su nombre: \")\n",
+    "apellido = input(\"Ingrese su apellido: \")\n",
+    "print(nombre +\" \"+apellido)\n",
+    "print(nombre[0] + apellido[0])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "e77e8733-092b-4424-a3ea-12fd327c1fa8",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese un texto:  supercalifrasticolisticoespialidosox.\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "¿Termina con un punto? \n",
+      "Si\n",
+      "¿Contiene únicamente caracteres alfabéticos? \n",
+      "No\n",
+      "¿Hay una letra 'x' en la cadena? \n",
+      "Si\n",
+      "supErcalifrasticolisticoEspialidosox.\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 3:\n",
+    "#Escribe un programa que acepte una cadena de texto del usuario.\n",
+    "#Determina e imprime la siguiente información sobre la cadena:\n",
+    "#¿Termina con un punto?\n",
+    "#¿Contiene únicamente caracteres alfabéticos?\n",
+    "#¿Hay una letra 'x' en la cadena?\n",
+    "#Crea e imprime una nueva cadena donde todas las letras e se cambien por E.\n",
+    "\n",
+    "cad = input(\"Ingrese un texto: \")\n",
+    "print(\"¿Termina con un punto? \")\n",
+    "if cad[len(cad)-1] == '.':\n",
+    "    print(\"Si\") \n",
+    "else:\n",
+    "    print(\"No\")\n",
+    "print(\"¿Contiene únicamente caracteres alfabéticos? \")\n",
+    "if cad.isalpha():\n",
+    "    print(\"Si\")\n",
+    "else:\n",
+    "    print(\"No\")\n",
+    "print(\"¿Hay una letra 'x' en la cadena? \")\n",
+    "if \"x\" in cad:\n",
+    "    print(\"Si\")\n",
+    "else:\n",
+    "    print(\"No\")\n",
+    "print(cad.replace(\"e\", \"E\"))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "c6b18099-7d36-479a-b2d3-5b7d6c103e02",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese una oración:  Hola como estas espero muy bien\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Primer caracter: H, aparece: 1 veces\n",
+      "Ultimo caracter: n, aparece: 1 veces\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 4\n",
+    "#Escribe un programa que le pida al usuario ingresar una oración.\n",
+    "#El programa debe determinar e imprimir la siguiente información:\n",
+    "#El primer carácter de la cadena de texto y el número de veces que aparece en la cadena.\n",
+    "#El último carácter de la cadena de texto y el número de veces que aparece en la cadena.\n",
+    "\n",
+    "oracion = input(\"Ingrese una oración: \")\n",
+    "ini = oracion[0]\n",
+    "fin = oracion[len(oracion)-1]\n",
+    "print(f\"Primer caracter: {ini}, aparece: {oracion.count(ini)} veces\")\n",
+    "print(f\"Ultimo caracter: {fin}, aparece: {oracion.count(fin)} veces\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "d3016fc3-2451-4895-a637-175f00615b75",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese el valor del radio:  5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "El área del circulo es: 78.53975 \n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 5\n",
+    "#Escribe una aplicación que solicite ingresar el radio de un círculo.\n",
+    "#Acepta la entrada del usuario en una variable.\n",
+    "#Calcula e imprime el área del círculo cuyo radio fue ingresado.\n",
+    "#La fórmula para el área de un círculo es πr² (pi por el cuadrado del radio).\n",
+    "#Usa 3.14159 como valor de pi.\n",
+    "pi = 3.14159\n",
+    "radio = int(input(\"Ingrese el valor del radio: \"))\n",
+    "area = (radio**2)*pi\n",
+    "print(f\"El área del circulo es: {area} \")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "ab7d4b8d-6582-4190-b5bf-6eed15812ee8",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese el primer numero entero:  7\n",
+      "Ingrese el segundo numero entero:  24\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "168\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 6:\n",
+    "#Escribe un programa que solicite dos veces un número entero.\n",
+    "#Imprime el producto de los dos números.\n",
+    "#Una vez que funcione correctamente, intenta ingresar números con punto decimal.\n",
+    "#¿Qué sucede? ¿Por qué?\n",
+    "#Ahora intenta ingresar datos que no sean numéricos.\n",
+    "#¿Qué sucede? ¿Por qué?\n",
+    "num1 = int(input(\"Ingrese el primer numero entero: \"))\n",
+    "num2 = int(input(\"Ingrese el segundo numero entero: \"))\n",
+    "print(num1*num2)\n",
+    "\n",
+    "# Respuesta a las preguntas del Ejercicio 6:\n",
+    "# 1. Si ingresas decimales: Da un ValueError porque int() no sabe convertir puntos.\n",
+    "# 2. Si ingresas texto: Da un ValueError porque no es una representación numérica."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "b04d60aa-a3be-43c6-a0ce-9f6029e5c42b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese una palabra:  hola\n",
+      "Ingrese el número de veces que se repetira la palabra:  3\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "holaholahola\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 7:\n",
+    "#Escribe un programa que solicite al usuario una cadena de texto y luego solicite un número.\n",
+    "#El programa debe crear e imprimir una nueva cadena usando el operador de repetición con la cadena y el número.\n",
+    "#Por ejemplo, si la cadena es hola y el número es 3, entonces se debe imprimir: holaholahola\n",
+    "txt = input(\"Ingrese una palabra: \")\n",
+    "veces = int(input(\"Ingrese el número de veces que se repetira la palabra: \"))\n",
+    "\n",
+    "print(txt*veces)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "2e0f8aa1-1f89-4ac2-a1fa-3fff699c1817",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Ingrese el numero base:  2\n",
+      "Ingrese el exponente:  5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "32\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejercicio 8:\n",
+    "#Escribe un programa que solicite al usuario dos números.\n",
+    "#El primer número será la base y el segundo será el exponente.\n",
+    "#Imprime el resultado de elevar la base al exponente.\n",
+    "\n",
+    "base = int(input(\"Ingrese el numero base: \"))\n",
+    "expo = int(input(\"Ingrese el exponente: \"))\n",
+    "\n",
+    "print(base**expo)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f143f4c5-e276-4779-ac27-80c731b8ffa1",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python (Clase Datos)",
+   "language": "python",
+   "name": "clase_datos"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.1"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
